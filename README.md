@@ -27,7 +27,7 @@ End-to-end FP&A project on a fictional coffee-equipment company. **All data is s
 - **Risk:** three scenarios, a price/volume grid and 10,000 simulations.
 
 ## Results
-See [outputs/SUMMARY.md](outputs/SUMMARY.md).
+See [outputs/SUMMARY.md](SUMMARY.md).
 
 ### Management summary (synthetic data)
 
